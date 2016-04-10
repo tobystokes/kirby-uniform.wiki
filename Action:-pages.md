@@ -15,7 +15,8 @@ return function($site, $pages, $page) {
 			'actions' => array(
 				array(
 					'_action' => 'pages', // where to send the data
-					'template'    => 'entry' // what template to use for new entries
+					'template'    => 'widget', // what template to use for new entries
+					'parent'    => 'home' // what template to use for new entries
 				)
 			)
 		)
